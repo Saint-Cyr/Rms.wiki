@@ -1,0 +1,22 @@
+version 1.0 Beta
+--------RESELLER----------
+  - Register new Client (by a RESELLER or SUPER-RESELLER)
+  - Add new branch to a client
+  - See his profile with list of his contract(s) + related client(s)
+  - Get notification for end of contract for a client
+--------SUPER-RESELLER--------
+  - Register new RESELLER
+  - can do what a RESELLER does
+--------ADMIN--------
+  - Can add new SUPER-RESELLER or RESELLER
+  - Can disable a SUPER-RESELLER or RESELLER
+  - Can remove a RESELLER
+  - Get notification for end of contract for all RESELLER
+  - Get notification for new contract
+  - Get notification for new Branch
+  - Can create a subdomain (URL)
+--------SUPER-ADMIN--------
+  - Can do what an ADMIN does
+  - Can add new ADMIN
+  - Can disable an ADMIN
+  - Can remove an ADMIN
